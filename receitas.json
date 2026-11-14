@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-11-10T19:08:23.662Z",
+  "atualizadoEm": "2026-11-14T20:04:42.590Z",
   "receitas": [
     {
       "id": "6ed38eb4-d72e-4187-b996-7a6bb22cce08",
@@ -545,11 +545,13 @@
       "ingredients": [
         "cenoura no vapor (10min + 1/2 de água)",
         "batata doce (15min + cobrir de água as batatas)",
-        "arroz integral (20min + 2 copos de arroz + 3 copos de água)"
+        "arroz integral (20min + 2 copos de arroz + 3 copos de água)",
+        "batata inglesa (25min + cobrir de água as batatas)",
+        "feijão (35min + cobrir de água o feijão)"
       ],
       "instructions": "",
       "createdAt": "2026-11-10T19:08:13.149Z",
-      "updatedAt": "2026-11-10T19:08:13.149Z"
+      "updatedAt": "2026-11-14T20:04:30.572Z"
     }
   ]
 }

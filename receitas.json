@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-11-15T18:20:43.722Z",
+  "atualizadoEm": "2026-12-13T13:39:06.302Z",
   "receitas": [
     {
       "id": "6ed38eb4-d72e-4187-b996-7a6bb22cce08",
@@ -164,14 +164,14 @@
       "id": "1bacb130-5315-4453-b524-49c7d17dabf5",
       "name": "Crepe/panqueca",
       "ingredients": [
-        "3 ovos",
-        "150g tapioca",
-        "100ml leite (vegetal ou animal)",
+        "6 ovos",
+        "300g tapioca",
+        "200ml leite (vegetal ou animal)",
         "15g chia (opcional)"
       ],
       "instructions": "Misturar os ingredientes na sequência da lista, e após misturar, imediatamente cozinhar os crepes em frigideira antiaderente pré aquecida (não precisa untar).\nRende de 6 a 7 crepes dependendo do tamanho.",
       "createdAt": "2026-10-04T00:55:07.656Z",
-      "updatedAt": "2026-10-04T00:55:07.656Z"
+      "updatedAt": "2026-12-13T13:38:50.124Z"
     },
     {
       "id": "b5c5f0d6-8d93-4157-89e8-5dae07d29482",
@@ -193,7 +193,7 @@
       "id": "65506c0a-5f43-4376-8a81-024360381a3f",
       "name": "Bolo de cenoura",
       "ingredients": [
-        "300g cenoura cozida no vapor",
+        "260g cenoura cozida no vapor",
         "2 ovos",
         "30g óleo",
         "45g açúcar",
@@ -206,7 +206,7 @@
       ],
       "instructions": "",
       "createdAt": "2026-10-04T01:06:17.839Z",
-      "updatedAt": "2026-10-04T01:06:17.839Z"
+      "updatedAt": "2026-12-13T13:38:19.275Z"
     },
     {
       "id": "d7682ea1-c366-472c-bc30-a35d429a9943",
